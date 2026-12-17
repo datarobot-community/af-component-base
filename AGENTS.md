@@ -56,4 +56,4 @@ A follow-up could ship a `.Taskfile.template` in the rendered project that produ
 
 ## CI parity
 
-`.github/workflows/validate-template.yaml` runs `task validate` across Python 3.11 / 3.12 / 3.13. If you change either the workflow or the Taskfile, update the other so they stay in sync — drift between local and CI is the whole problem this setup exists to prevent.
+`.github/workflows/validate-template.yaml` runs `task validate` across Python 3.12 / 3.13. If you change either the workflow or the Taskfile, update the other so they stay in sync — drift between local and CI is the whole problem this setup exists to prevent.

@@ -48,7 +48,7 @@ This component is intended for app developers starting a new App Framework proje
 
 # Prerequisites
 
-- Python 3.11+
+- Python 3.12+
 - [`uv`](https://docs.astral.sh/uv/) installed
 - [`dr`](https://cli.datarobot.com) installed
 
@@ -101,7 +101,7 @@ The repo root has a `Taskfile.yaml` that renders the template into `mytemplate/`
 task validate
 ```
 
-This renders both `include_core=true` and `include_core=false` variants, runs `yamlfmt -lint` on each, and then runs the rendered project's own `dr task install`, `dr task <ns>:lint-check`, and `dr task <ns>:test|unit` for the appropriate components. CI (`.github/workflows/validate-template.yaml`) runs the same command across Python 3.11, 3.12, and 3.13.
+This renders both `include_core=true` and `include_core=false` variants, runs `yamlfmt -lint` on each, and then runs the rendered project's own `dr task install`, `dr task <ns>:lint-check`, and `dr task <ns>:test|unit` for the appropriate components. CI (`.github/workflows/validate-template.yaml`) runs the same command across Python 3.12 and 3.13.
 
 For fast iteration, run individual subtasks:
 
